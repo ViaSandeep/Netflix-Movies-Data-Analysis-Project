@@ -17,10 +17,10 @@ The objective of the project was to analyze a dataset of approximately 9,800 Net
 ## **Approach**
 - Data Exploration – Checked dataset shape, info, duplicates, NaNs (none found).
 - Data Cleansing –
-- Converted Release_Date → Year
-- Eliminated irrelevant columns (Overview, Original_Language, Poster_Url)
-- Categorized Vote_Average into 4 bins: popular, average, below_avg, not_popular
-- Split multi‑genre strings into separate rows for granular analysis
+   - Converted Release_Date → Year
+   - Eliminated irrelevant columns (Overview, Original_Language, Poster_Url)
+   - Categorized Vote_Average into 4 bins: popular, average, below_avg, not_popular
+   - Split multi‑genre strings into separate rows for granular analysis
 - Visualization – Used Seaborn & Matplotlib to plot genre distribution, vote categories, and release year trends.
 
 ---
